@@ -22,7 +22,7 @@
             tools:ignore="HardcodedText" />
         <ListView
             android:id="@+id/notesListView"
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:backgroundTint="#FF0000" />
     </LinearLayout>
@@ -53,7 +53,7 @@
                 android:text="Tytuł notatki"
                 tools:ignore="HardcodedText" />
             <EditText
-                android:id="@+id/NewNoteTitleEditText"
+                android:id="@+id/noteTitleEditText"
                 android:layout_width="match_parent"
                 android:layout_height="0dp"
                 android:layout_weight="6"
@@ -71,10 +71,10 @@
                 android:layout_width="match_parent"
                 android:layout_height="0dp"
                 android:layout_weight="4"
-                android:text="Tytuł notatki"
+                android:text="Treść notatki"
                 tools:ignore="HardcodedText" />
             <EditText
-                android:id="@+id/NewNoteContentsEditText"
+                android:id="@+id/noteContentsEditText"
                 android:layout_width="match_parent"
                 android:layout_height="0dp"
                 android:layout_weight="6"
